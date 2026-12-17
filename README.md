@@ -1,4 +1,4 @@
-# CMSC 254 Quiz Program --- README
+# CMSC Quiz Program --- README
 
 ## ⚠️ IMPORTANT: This program was designed to run in **Thonny, NOT PyCharm!**
 
