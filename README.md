@@ -2,7 +2,7 @@
 
 ## 1. What This Program Does
 
-**Important: This was designed to run in Thonny, not PyCharm!**
+## ⚠️ IMPORTANT: This program was designed to run in **Thonny, NOT PyCharm!**
 
 This Python program creates a quiz using **Tkinter**, Python's built-in
 library for creating graphical windows.
