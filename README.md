@@ -2,6 +2,8 @@
 
 ## 1. What This Program Does
 
+**Important: This was designed to run in Thonny, not PyCharm!**
+
 This Python program creates a quiz using **Tkinter**, Python's built-in
 library for creating graphical windows.
 
