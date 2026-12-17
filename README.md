@@ -142,7 +142,7 @@ For example:
 answers = [
     ["Paris"],
     ["10", "ten"],
-    ["Python", "python 3"]
+    ["Me", "me", "me again"]
 ]
 ```
 
