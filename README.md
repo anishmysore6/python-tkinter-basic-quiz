@@ -1,8 +1,9 @@
 # CMSC 254 Quiz Program --- README
 
+## ⚠️ IMPORTANT: This program was designed to run in **Thonny, NOT PyCharm!**
+
 ## 1. What This Program Does
 
-## ⚠️ IMPORTANT: This program was designed to run in **Thonny, NOT PyCharm!**
 
 This Python program creates a quiz using **Tkinter**, Python's built-in
 library for creating graphical windows.
