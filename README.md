@@ -67,13 +67,13 @@ For example:
 questions = [
     "What is the capital of France?",
     "What is 5 + 5?",
-    "What programming language are we using?"
+    "Who is the goat"
 ]
 
 answers = [
     "Paris",
     "10",
-    "Python"
+    "Me"
 ]
 ```
 
