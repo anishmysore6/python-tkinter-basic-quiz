@@ -102,7 +102,7 @@ question's answer from a string into a list.
 answers = [
     "Paris",
     "10",
-    "Python"
+    "Me"
 ]
 ```
 
@@ -112,7 +112,7 @@ answers = [
 answers = [
     ["Paris", "paris, france"],
     ["10", "ten"],
-    ["Python", "python 3"]
+    ["Me", "me", "me again"]
 ]
 ```
 
