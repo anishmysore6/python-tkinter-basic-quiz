@@ -1,7 +1,5 @@
 # CMSC Quiz Program --- README
 
-## ⚠️ IMPORTANT: This program was designed to run in **Thonny, NOT PyCharm!**
-
 ## 1. What This Program Does
 
 
