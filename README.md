@@ -1,4 +1,4 @@
-# CMSC Quiz Program --- README
+# CMSC Quiz Program 📝
 
 ## 1. What This Program Does
 
